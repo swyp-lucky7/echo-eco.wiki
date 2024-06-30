@@ -20,6 +20,10 @@
 | type | String (ANIMAL, PLANT) | 동물일 경우 **ANIMAL**, 식물일 경우 **PLANT**, 모두 검색일 경우 적지 않습니다 | X |
 | isPossible | String (true, false) | 이 동물이 사용가능한지 여부 | X |
 
+<br>
+
+<br>
+
 
 #### 응답
 | name | type | description |
