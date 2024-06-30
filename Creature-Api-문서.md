@@ -7,9 +7,8 @@
 ![](https://img.shields.io/static/v1?label=&message=EMIT&color=brightgreen)
 ![](https://img.shields.io/static/v1?label=&message=ON&color=blue) 
  
-### API Description
+### 동물 List API
 ![](https://img.shields.io/static/v1?label=&message=GET&color=blue)
- **동물 List API**
  
 <details markdown="1">
 <summary>Detail</summary>
