@@ -9,7 +9,7 @@
  
 ### API Description
 ![](https://img.shields.io/static/v1?label=&message=GET&color=blue)
-동물 List API
+ **동물 List API**
  
 <details markdown="1">
 <summary>Detail</summary>
