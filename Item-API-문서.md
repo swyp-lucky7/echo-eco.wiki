@@ -55,7 +55,7 @@ URL: /item/list
     ```
     
 
-### 아이템 클릭 API
+<h2> 아이템 클릭 API </h2>
 
 **Method: GET**
 
@@ -102,7 +102,7 @@ URL: /item/click
     ```
     
 
-### 아이템 선택 API (아이템 구매)
+<h2> 아이템 선택 API (아이템 구매) </h2>
 
 **Method: POST**
 
