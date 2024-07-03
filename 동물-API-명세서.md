@@ -76,7 +76,7 @@ URL: /character/pick
     
     ```json
     {
-    	character_id: 1
+    	"character_id": 1
     }
     ```
     
