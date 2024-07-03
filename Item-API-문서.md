@@ -1,5 +1,3 @@
-<h1>아이템 API 명세서</h1>
-
 <h2> 아이템 List API </h2>
 
 **Method: ![](https://img.shields.io/static/v1?label=&message=GET&color=blue)**
