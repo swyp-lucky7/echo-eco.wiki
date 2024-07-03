@@ -4,7 +4,7 @@ URL: /character/list <br>
 **Method: GET**
 
 <details markdown="1">
-<summary>list</summary>
+<summary>details</summary>
 
 
 ### 요청
