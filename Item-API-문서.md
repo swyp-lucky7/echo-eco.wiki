@@ -6,7 +6,9 @@
 
 URL: /item/list
 
-- Detail
+<details markdown="1">
+<summary>list</summary>
+
     
     ### 요청
     
@@ -53,6 +55,7 @@ URL: /item/list
     	]
     }
     ```
+</details>
     
 
 <h2> 아이템 클릭 API </h2>
@@ -61,7 +64,8 @@ URL: /item/list
 
 URL: /item/click
 
-- Detail
+<details markdown="1">
+<summary>list</summary>
     
     ### 요청
     
@@ -100,7 +104,7 @@ URL: /item/click
     	}
     }
     ```
-    
+</details>
 
 <h2> 아이템 선택 API (아이템 구매) </h2>
 
@@ -108,7 +112,8 @@ URL: /item/click
 
 URL: /item/pick
 
-- Detail
+<details markdown="1">
+<summary>list</summary>
     
     ### 요청
     
@@ -154,3 +159,4 @@ URL: /item/pick
     	}
     }
     ```
+</details>
