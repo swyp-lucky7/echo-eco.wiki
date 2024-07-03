@@ -7,7 +7,7 @@
 {
     "statusCode": 200,
     "responseMessage": "ok",
-    "data": data
+    "data":{}
 }
 ```
 
