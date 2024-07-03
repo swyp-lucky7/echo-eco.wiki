@@ -131,9 +131,8 @@ URL: /item/pick
     | name | type | description | example |
     | --- | --- | --- | --- |
     | item | Object | 클릭한 아이템의 정보 | {<br>“id": 1,<br>"name": "장난감 공",<br>"description": "북극곰이 좋아하는 공..",<br>"price": 100,<br>"level_up": 1<br>"image_url": "http://~~"<br>}|
-    | user_point | Integer | 현재 유저 보유 포인트(구매 후 유저 포인트) | 1000 |
-    | level | Integer | 현재 캐릭터 레벨
-    (구매 후 캐릭터 레벨) | 10 |
+    | user_point | Integer | 현재 유저 보유 포인트<br>(구매 후 유저 포인트) | 1000 |
+    | level | Integer | 현재 캐릭터 레벨<br>(구매 후 캐릭터 레벨) | 10 |
     
     응답 예시
     
