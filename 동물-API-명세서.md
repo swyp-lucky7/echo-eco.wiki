@@ -1,7 +1,3 @@
-# API 명세서
-
-# 동물 API 명세서
-
 ### 캐릭터 List API
 
 **Method: GET**
