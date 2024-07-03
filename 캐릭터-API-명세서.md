@@ -1,13 +1,12 @@
 ### 캐릭터 List API
 
+URL: /character/list
 **Method: GET**
 
 <details markdown="1">
 <summary>list</summary>
 
-URL: /character/list
 
-- Detail
 ### 요청
 
 | name | type | description | required |
@@ -61,14 +60,11 @@ URL: /character/list
 
 ## 캐릭터 선택 API
 
+URL: /character/pick
 **Method: POST**
 
 <details markdown="1">
 <summary>details</summary>
-
-URL: /character/pick
-
-- Detail
 
 ### 요청
 
@@ -119,14 +115,12 @@ URL: /character/pick
 
 ## 유저가 사용중인 캐릭터 API
 
+URL: /character/user
 **Method: GET**
 
 <details markdown="1">
 <summary>details</summary>
 
-URL: /character/user
-
-- Detail
  ### 요청
     
 요청 파라미터 X ( 세션 이용 )
