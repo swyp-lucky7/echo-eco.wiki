@@ -2,7 +2,7 @@
 
 <h2> 아이템 List API </h2>
 
-**Method: GET**
+**Method: ![](https://img.shields.io/static/v1?label=&message=GET&color=blue)**
 
 URL: /item/list
 
@@ -57,7 +57,7 @@ URL: /item/list
 
 <h2> 아이템 클릭 API </h2>
 
-**Method: GET**
+**Method: ![](https://img.shields.io/static/v1?label=&message=GET&color=blue)**
 
 URL: /item/click
 
@@ -104,7 +104,7 @@ URL: /item/click
 
 <h2> 아이템 선택 API (아이템 구매) </h2>
 
-**Method: POST**
+**Method: ![](https://img.shields.io/static/v1?label=&message=POST&color=brightgreen)**
 
 URL: /item/pick
 
