@@ -34,22 +34,22 @@ URL: /item/list
     	"statusCode": 200,
     	"responseMessage": "ok",
     	"data": [
-    		{
-    			"id": 1,
-    			"name": "장난감 공",
-    			"description": "북극곰이 좋아하는 공..",
-    			"price": 100,
-    			"level_up": 1,
-    			"image_url": "http://~~"
-    		},
-    		{
-    			"id": 2,
-    			"name": "이글루",
-    			"description": "북극곰이 좋아하는 집..",
-    			"price": 200,
-    			"level_up": 2,
-    			"image_url": "http://~~"
-    		}
+    	    {
+    		"id": 1,
+    		"name": "장난감 공",
+    		"description": "북극곰이 좋아하는 공..",
+    		"price": 100,
+    		"level_up": 1,
+    		"image_url": "http://~~"
+    	    },
+    	    {
+    		"id": 2,
+    		"name": "이글루",
+    		"description": "북극곰이 좋아하는 집..",
+    		"price": 200,
+    		"level_up": 2,
+    		"image_url": "http://~~"
+    	    }
     	]
     }
     ```
@@ -87,13 +87,13 @@ URL: /item/click
     	"statusCode": 200,
     	"responseMessage": "ok",
     	"data": {
-    			"item": {
-    				"id": 1,
-    				"name": "장난감 공",
-    				"description": "북극곰이 좋아하는 공..",
-    				"price": 100,
-    				"level_up": 1,
-    				"image_url": "http://~~"
+    	    "item": {
+    		"id": 1,
+    		"name": "장난감 공",
+    		"description": "북극곰이 좋아하는 공..",
+    		"price": 100,
+    		"level_up": 1,
+    		"image_url": "http://~~"
     	    },
     	    "user_point": 1000
     	    "available_buy": true
@@ -141,13 +141,13 @@ URL: /item/pick
     	"statusCode": 200,
     	"responseMessage": "ok",
     	"data": {
-    			"item": {
-    				"id": 1,
-    				"name": "장난감 공",
-    				"description": "북극곰이 좋아하는 공..",
-    				"price": 100,
-    				"level_up": 1,
-    				"image_url": "http://~~"
+    	    "item": {
+    		"id": 1,
+    		"name": "장난감 공",
+    		"description": "북극곰이 좋아하는 공..",
+    		"price": 100,
+    		"level_up": 1,
+    		"image_url": "http://~~"
     	    },
     	    "user_point": 900
     	    "level": 10
