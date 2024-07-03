@@ -85,22 +85,22 @@ URL: /item/click
 응답 예시
     
 ```json
-    {
-    	"statusCode": 200,
-    	"responseMessage": "ok",
-    	"data": {
-    	    "item": {
-    		"id": 1,
-    		"name": "장난감 공",
-    		"description": "북극곰이 좋아하는 공..",
-    		"price": 100,
-    		"level_up": 1,
-    		"image_url": "http://~~"
-    	    },
-    	    "user_point": 1000
-    	    "available_buy": true
-    	}
+{
+    "statusCode": 200,
+    "responseMessage": "ok",
+    "data": {
+        "item": {
+            "id": 1,
+    	    "name": "장난감 공",
+    	    "description": "북극곰이 좋아하는 공..",
+    	    "price": 100,
+    	    "level_up": 1,
+    	    "image_url": "http://~~"
+    	},
+    	"user_point": 1000
+    	"available_buy": true
     }
+}
 ```
 </details>
 
@@ -140,21 +140,21 @@ URL: /item/pick
 응답 예시
     
 ```json
-    {
-    	"statusCode": 200,
-    	"responseMessage": "ok",
-    	"data": {
-    	    "item": {
-    		"id": 1,
-    		"name": "장난감 공",
-    		"description": "북극곰이 좋아하는 공..",
-    		"price": 100,
-    		"level_up": 1,
-    		"image_url": "http://~~"
-    	    },
-    	    "user_point": 900
-    	    "level": 10
-    	}
+{
+    "statusCode": 200,
+    "responseMessage": "ok",
+    "data": {
+    	"item": {
+    	    "id": 1,
+    	    "name": "장난감 공",
+    	    "description": "북극곰이 좋아하는 공..",
+    	    "price": 100,
+    	    "level_up": 1,
+    	    "image_url": "http://~~"
+    	},
+    	"user_point": 900
+    	"level": 10
     }
+}
 ```
 </details>
