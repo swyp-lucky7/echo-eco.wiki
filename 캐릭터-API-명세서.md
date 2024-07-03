@@ -1,6 +1,6 @@
 ### 캐릭터 List API
 
-URL: /character/list
+URL: /character/list <br>
 **Method: GET**
 
 <details markdown="1">
@@ -60,7 +60,7 @@ URL: /character/list
 
 ## 캐릭터 선택 API
 
-URL: /character/pick
+URL: /character/pick <br>
 **Method: POST**
 
 <details markdown="1">
@@ -115,7 +115,7 @@ URL: /character/pick
 
 ## 유저가 사용중인 캐릭터 API
 
-URL: /character/user
+URL: /character/user <br>
 **Method: GET**
 
 <details markdown="1">
