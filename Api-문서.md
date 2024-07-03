@@ -4,14 +4,14 @@
 ### 공통 Api Response 
 
 ```json
--- 성공시
+## 성공시 ##
 {
     "statusCode": 200,
     "responseMessage": "ok",
     "data":{}
 }
 
--- 실패시
+## 실패시 ##
 {
     "statusCode": 400,
     "responseMessage": "Bad Request",
