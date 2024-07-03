@@ -3,7 +3,6 @@
 **Method: GET**
 
 URL: /character/list
-
 - Detail
     
     ### 요청
