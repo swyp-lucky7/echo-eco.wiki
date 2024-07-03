@@ -2,6 +2,9 @@
 
 **Method: GET**
 
+<details markdown="1">
+<summary>list</summary>
+
 URL: /character/list
 
 - Detail
