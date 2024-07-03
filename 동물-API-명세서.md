@@ -54,13 +54,17 @@ URL: /character/list
     ]
 }
 ```
-    
+
+</details>
 
 ---
 
-### 캐릭터 선택 API
+## 캐릭터 선택 API
 
 **Method: POST**
+
+<details markdown="1">
+<summary>details</summary>
 
 URL: /character/pick
 
@@ -109,13 +113,16 @@ URL: /character/pick
     },
 }
 ```
-    
+</details>    
 
 ---
 
-### 유저가 사용중인 캐릭터 API
+## 유저가 사용중인 캐릭터 API
 
 **Method: GET**
+
+<details markdown="1">
+<summary>details</summary>
 
 URL: /character/user
 
@@ -171,6 +178,6 @@ URL: /character/user
     "data": "사용하고 있는 캐릭터가 없습니다"
 }
 ```
-    
+</details> 
 
 ---
