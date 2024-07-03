@@ -1,6 +1,16 @@
 ## 공통
 요청 domain: http://13.124.73.201:8080/
 
+### 공통 Api Response 
+
+```json
+{
+    "statusCode": 200,
+    "responseMessage": "ok",
+    "data": data
+}
+```
+
 ## 문제
 
 ## 캐릭터
