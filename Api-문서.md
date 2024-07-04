@@ -20,6 +20,7 @@
 ```
 
 ## 문제
+[문제 API 명세서](https://github.com/swyp-lucky7/echo-eco/wiki/%EB%AC%B8%EC%A0%9C-API-%EB%AA%85%EC%84%B8%EC%84%9C)
 
 ## 캐릭터
 [캐릭터 API 명세서](https://github.com/swyp-lucky7/echo-eco/wiki/%EC%BA%90%EB%A6%AD%ED%84%B0-API-%EB%AA%85%EC%84%B8%EC%84%9C)
