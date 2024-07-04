@@ -1,14 +1,10 @@
-# API 명세서
-
-# 문제 API 명세서
-
 ### 문제 List API
 
 **Method: GET**
-
 URL: /question/list
 
-- Detail
+<details markdown="1">
+<summary>details</summary>
     
     ### 요청
     
@@ -55,15 +51,16 @@ URL: /question/list
     		]
     }
     ```
+</details>
     
 
 ### 문제 제공 API
 
 **Method: GET**
-
 URL: /question/given
 
-- Detail
+<details markdown="1">
+<summary>details</summary>
     
     ### 요청
     
@@ -104,15 +101,17 @@ URL: /question/given
     		}
     }
     ```
-    
+</details>
 
-### 문제 풀이 API
+---
+
+## 문제 풀이 API
 
 **Method: POST**
-
 URL: /question/solving
 
-- Detail
+<details markdown="1">
+<summary>details</summary>
     
     ### 요청
     
@@ -149,15 +148,17 @@ URL: /question/solving
     		}
     }
     ```
-    
+</details>
 
-### 문제 카운트 API
+---
+
+## 문제 카운트 API
 
 **Method: GET**
-
 URL: /question/count
 
-- Detail
+<details markdown="1">
+<summary>details</summary>
     
     ### 요청
     
@@ -182,15 +183,17 @@ URL: /question/count
     		}
     } 
     ```
-    
+</details>
 
-### 영상 클릭 API
+---
+
+## 영상 클릭 API
 
 **Method: GET**
-
 URL: /video/click
 
-- Detail
+<details markdown="1">
+<summary>details</summary>
     
     ### 요청
     
@@ -221,15 +224,19 @@ URL: /video/click
     		}
     }
     ```
+
+</details>
+
+---
     
 
-### 콘텐츠 남은 횟수 API
+## 콘텐츠 남은 횟수 API
 
 **Method: GET**
-
 URL: /question/remaining
 
-- Detail
+<details markdown="1">
+<summary>details</summary>
     
     ### 요청
     
@@ -256,3 +263,5 @@ URL: /question/remaining
     		}
     } 
     ```
+
+</details>
