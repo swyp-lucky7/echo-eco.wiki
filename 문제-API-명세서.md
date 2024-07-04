@@ -1,4 +1,4 @@
-### 문제 List API
+## 문제 List API
 
 **Method: GET**
 URL: /question/list
@@ -53,8 +53,9 @@ URL: /question/list
     ```
 </details>
     
+---
 
-### 문제 제공 API
+## 문제 제공 API
 
 **Method: GET**
 URL: /question/given
