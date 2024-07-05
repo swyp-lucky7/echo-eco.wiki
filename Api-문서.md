@@ -23,7 +23,7 @@
 [문제 API 명세서](https://github.com/swyp-lucky7/echo-eco/wiki/%EB%AC%B8%EC%A0%9C-API-%EB%AA%85%EC%84%B8%EC%84%9C)
 
 ## 캐릭터
-[캐릭터 API 명세서](https://github.com/swyp-lucky7/echo-eco/wiki/%EC%BA%90%EB%A6%AD%ED%84%B0-API-%EB%AA%85%EC%84%B8%EC%84%9C)
+[캐릭터-맵 API 명세서](https://github.com/swyp-lucky7/echo-eco/wiki/%EC%BA%90%EB%A6%AD%ED%84%B0%E2%80%90%EB%B0%B0%EA%B2%BD-API-%EB%AA%85%EC%84%B8%EC%84%9C)
 
 ## 아이템 ( 상점 )
 [아이템 API 명세서](https://github.com/swyp-lucky7/echo-eco/wiki/Item-API-%EB%AC%B8%EC%84%9C)
