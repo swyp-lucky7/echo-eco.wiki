@@ -139,7 +139,7 @@ URL: /character/user <br>
 | --- | --- | --- | --- |
 | character | Object | 사용중인 동물의 정보 | json |
 | level | Integer | 현재 캐릭터 레벨 | 29 |
-| mode | String | clean, trash | clean |
+| environment | String | clean, trash | clean |
 | mapImage | String | url | https://~ |
 | characterImage | String | url | https://~ |
 
@@ -164,7 +164,7 @@ URL: /character/user <br>
             "isPossible": true
         },
         "level": 25,
-        "mode": "clean",
+        "environment": "clean",
         "mapImage": "https://~",
         "characterImage": "https://~",
     }
