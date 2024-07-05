@@ -26,6 +26,7 @@ URL: /character/list <br>
 | description | String | 설명 | [{"step”: “설명1”}, {”step”: “설명2”}] |
 | maxLevel | Integer | 맥스 레벨 | 100 |
 | isPossible | Boolean | 사용가능 여부 | true 또는 false |
+| pickImage | String | 이미지 url | https://~ |
 
 응답 예시
 
@@ -40,7 +41,8 @@ URL: /character/list <br>
             "name": "폴라",
             "description": "하얀 곰",
             "maxLevel": 100,
-            "isPossible": true
+            "isPossible": true,
+            "pickImage": "https://~",
         },
         {
             "id": 2,
@@ -48,7 +50,8 @@ URL: /character/list <br>
             "name": "쿼카",
             "description": "쿼카",
             "maxLevel": 100,
-            "isPossible": false
+            "isPossible": false,
+            "pickImage": "https://~",
         }
     ]
 }
@@ -131,18 +134,12 @@ URL: /character/user <br>
 
 | name | type | description | example |
 | --- | --- | --- | --- |
-| character | Object | 사용중인 동물의 정보 | {
-        "id": 1,
-        "type": "ANIMAL",
-        "name": "폴라",
-        "description": "하얀 곰",
-        "maxLevel": 100,
-        "isPossible": true
-}, |
+| character | Object | 사용중인 동물의 정보 | json |
 | level | Integer | 현재 캐릭터 레벨 | 29 |
 | mode | String | clean, trash | clean |
 | mapImage | String | url | https://~ |
 | characterImage | String | url | https://~ |
+
 
 
 
