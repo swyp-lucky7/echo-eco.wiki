@@ -113,7 +113,7 @@ URL: /character/pick <br>
 
 ---
 
-## 유저가 사용중인 캐릭터 API
+## 유저 정보 API
 
 URL: /character/user <br>
 **Method: GET**
@@ -140,6 +140,11 @@ URL: /character/user <br>
         "isPossible": true
 }, |
 | level | Integer | 현재 캐릭터 레벨 | 29 |
+| mode | String | clean, trash | clean |
+| mapImage | String | url | https://~ |
+| characterImage | String | url | https://~ |
+
+
 
 응답 예시
 
@@ -150,15 +155,18 @@ URL: /character/user <br>
     "statusCode": 200,
     "responseMessage": "ok",
     "data": {
-    "character": {
-        "id": 1,
-        "type": "ANIMAL",
-        "name": "폴라",
-        "description": "하얀 곰",
-        "maxLevel": 100,
-        "isPossible": true
-    },
-        "level": 25
+        "character": {
+            "id": 1,
+            "type": "ANIMAL",
+            "name": "폴라",
+            "description": "하얀 곰",
+            "maxLevel": 100,
+            "isPossible": true
+        },
+        "level": 25,
+        "mode": "clean",
+        "mapImage": "https://~",
+        "characterImage": "https://~",
     }
 }
 ```
