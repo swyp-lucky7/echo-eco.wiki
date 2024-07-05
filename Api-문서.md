@@ -27,5 +27,3 @@
 
 ## 아이템 ( 상점 )
 [아이템 API 명세서](https://github.com/swyp-lucky7/echo-eco/wiki/Item-API-%EB%AC%B8%EC%84%9C)
-
-## 맵
