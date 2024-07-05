@@ -27,6 +27,7 @@ URL: /character/list <br>
 | maxLevel | Integer | 맥스 레벨 | 100 |
 | isPossible | Boolean | 사용가능 여부 | true 또는 false |
 | pickImage | String | 이미지 url | https://~ |
+| frameImage | String | 이미지 url | https://~ |
 
 응답 예시
 
@@ -43,6 +44,7 @@ URL: /character/list <br>
             "maxLevel": 100,
             "isPossible": true,
             "pickImage": "https://~",
+            "frameImage": "https://~",
         },
         {
             "id": 2,
@@ -52,6 +54,7 @@ URL: /character/list <br>
             "maxLevel": 100,
             "isPossible": false,
             "pickImage": "https://~",
+            "frameImage": "https://~",
         }
     ]
 }
