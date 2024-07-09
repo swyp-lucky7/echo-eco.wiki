@@ -1,4 +1,4 @@
-### 캐릭터 List API
+## 캐릭터 List API
 
 URL: /character/list <br>
 **Method: GET**
