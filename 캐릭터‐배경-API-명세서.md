@@ -76,7 +76,7 @@ URL: /character/pick <br>
 
 | name | type | description | required |
 | --- | --- | --- | --- |
-| character_id | Integer | 동물 id | O |
+| characterId | Integer | 동물 id | O |
 
 **요청 예시:** http://13.124.73.201:8080/character/pick
 
