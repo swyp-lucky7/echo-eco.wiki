@@ -9,12 +9,8 @@ URL: /item/list
 
     
 ### 요청
-
-| name | type | description | required |
-| --- | --- | --- | --- |
-| character_id | Integer | 동물 id | O |
    
-**요청 예:** [http://13.124.73.201:8080/item/list?character_id](http://13.124.73.201:8080/item/list?Character_id)=1
+**요청 예:** [http://13.124.73.201:8080/item/list](http://13.124.73.201:8080/item/list)
     
 ### 응답
  
