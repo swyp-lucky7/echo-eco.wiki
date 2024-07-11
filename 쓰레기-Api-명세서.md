@@ -30,32 +30,26 @@ URL: /trash/clear <br>
 응답 예시
 
 ```json
+```json
 {
     "statusCode": 200,
     "responseMessage": "ok",
-    "data": [
-        {
+    "data": {
+        "character": {
             "id": 1,
             "type": "ANIMAL",
             "name": "폴라",
             "description": "하얀 곰",
             "maxLevel": 100,
-            "isPossible": true,
-            "pickImage": "https://~",
-            "frameImage": "https://~",
+            "isPossible": true
         },
-        {
-            "id": 2,
-            "type": "ANIMAL",
-            "name": "쿼카",
-            "description": "쿼카",
-            "maxLevel": 100,
-            "isPossible": false,
-            "pickImage": "https://~",
-            "frameImage": "https://~",
-        }
-    ]
+        "level": 25,
+        "environment": "clean",
+        "backgroundImage": "https://~",
+        "characterImage": "https://~",
+    }
 }
+```
 ```
 
 </details>
