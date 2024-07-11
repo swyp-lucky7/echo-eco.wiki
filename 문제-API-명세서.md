@@ -116,10 +116,10 @@ URL: /question/solving
     
     ### 요청
     
-    | name | type | description | example |
-    | --- | --- | --- | --- |
-    | id | Integer | 문제 id | 1 |
-    | select | String | 선택한 답 | A |
+    | name | type | description | example | required |
+    | --- | --- | --- | --- | --- |
+    | id | Integer | 문제 id | 1 | O |
+    | select | String | 선택한 답 | A | O |
     
     **요청 예**: http://13.124.73.201:8080/question/solving
     
