@@ -27,3 +27,6 @@
 
 ## 아이템 ( 상점 )
 [아이템 API 명세서](https://github.com/swyp-lucky7/echo-eco/wiki/Item-API-%EB%AC%B8%EC%84%9C)
+
+## 쓰레기
+[쓰레기 API 명세서] (https://github.com/swyp-lucky7/echo-eco/wiki/%EC%93%B0%EB%A0%88%EA%B8%B0-Api-%EB%AA%85%EC%84%B8%EC%84%9C)
