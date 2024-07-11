@@ -18,18 +18,14 @@ URL: /trash/clear <br>
 
 | name | type | description | example |
 | --- | --- | --- | --- |
-| id | Integer | 유니크키 |  |
-| type | String  | (ANIMAL, PLANT)동물, 식물 | ANIMAL |
-| name | String |  | 폴라 |
-| description | String | 설명 | [{"step”: “설명1”}, {”step”: “설명2”}] |
-| maxLevel | Integer | 맥스 레벨 | 100 |
-| isPossible | Boolean | 사용가능 여부 | true 또는 false |
-| pickImage | String | 이미지 url | https://~ |
-| frameImage | String | 이미지 url | https://~ |
+| character | Object | 사용중인 동물의 정보 | json |
+| level | Integer | 현재 캐릭터 레벨 | 29 |
+| environment | String | clean, trash | clean |
+| backgroundImage | String | url | https://~ |
+| characterImage | String | url | https://~ |
 
 응답 예시
 
-```json
 ```json
 {
     "statusCode": 200,
@@ -49,7 +45,6 @@ URL: /trash/clear <br>
         "characterImage": "https://~",
     }
 }
-```
 ```
 
 </details>
