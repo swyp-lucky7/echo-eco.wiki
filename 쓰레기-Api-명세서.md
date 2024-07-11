@@ -49,7 +49,7 @@ URL: /trash/clear <br>
 }
 ```
 
-#### 오류시
+#### 이미 청소를 한 유저일때
 ```json
 {
     "statusCode": 400,
