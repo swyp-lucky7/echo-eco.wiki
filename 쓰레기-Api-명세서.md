@@ -26,6 +26,8 @@ URL: /trash/clear <br>
 
 응답 예시
 
+#### 성공시
+
 ```json
 {
     "statusCode": 200,
@@ -44,6 +46,15 @@ URL: /trash/clear <br>
         "backgroundImage": "https://~",
         "characterImage": "https://~",
     }
+}
+```
+
+#### 오류시
+```json
+{
+    "statusCode": 400,
+    "responseMessage": "이미 오늘 쓰레기 청소를 한 유저입니다.",
+    "data": "error",
 }
 ```
 
