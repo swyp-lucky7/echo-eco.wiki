@@ -238,8 +238,6 @@ URL: /question/remaining
 
 ### 요청
 
-요청 파라미터 X
-
 **요청 예**: [http://13.124.73.201:8080/question/remaining](http://13.124.73.201:8080/question/remaining)
 
 <br>
