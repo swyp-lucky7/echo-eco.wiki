@@ -65,9 +65,16 @@ URL: /item/click
     
 | name | type | description | required |
 | --- | --- | --- | --- |
-| item_id | Integer | 아이템 아이디 | O |
+| item_id | Long | 아이템 아이디 | O |
  
-**요청 예:** [http://13.124.73.201:8080/item/click?item_id](http://13.124.73.201:8080/item/list?Character_id)=1
+**요청 예:** http://13.124.73.201:8080/item/click
+
+요청 body
+```json
+{
+    	"item_id": 1
+}
+```
     
 ### 응답
     
@@ -113,7 +120,7 @@ URL: /item/pick
     
 | name | type | description | required |
 | --- | --- | --- | --- |
-| item_id | Item | 아이템 아이디 | O |
+| item_id | Long | 아이템 아이디 | O |
     
 **요청 예:** http://13.124.73.201:8080/item/pick
     
@@ -121,7 +128,7 @@ URL: /item/pick
     
 ```json
 {
-    	item_id: 1
+    	"item_id": 1
 }
 ```
     
