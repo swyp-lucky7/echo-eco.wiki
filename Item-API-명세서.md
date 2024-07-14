@@ -16,7 +16,7 @@ URL: /item/list
  
 | name | type | description | example |
 | --- | --- | --- | --- |
-| id | Integer | 아이템의 아이디 |  |
+| id | Long | 아이템의 아이디 |  |
 | name | String |  | 장난감 공 |
 | description | String | 설명 | 북극곰이 좋아하는 공 |
 | price | Integer | 구매에 필요한 포인트 | 100 |
