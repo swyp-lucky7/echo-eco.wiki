@@ -9,17 +9,15 @@ URL: /question/list
     
 ### 요청
 
-| name | type | description | required |
-| --- | --- | --- | --- |
-| question_id | Integer | 문제 id | X |
+**요청 예**: [http://13.124.73.201:8080/question/list](http://13.124.73.201:8080/question/list)
 
-**요청 예**: [http://13.124.73.201:8080/question/list?question_id=1](http://13.124.73.201:8080/question/list?question_id=1&isSolved=false)
-    
+<br>
+
 ### 응답
 
 | name | type | description | example |
 | --- | --- | --- | --- |
-| id | Integer | 유니크 키 |  |
+| id | Integer | 유니크 키 | 1 |
 | name | String | 이름 | 해빙 감소 |
 | type | String | 타입(MULTIPLE_CHOICE, SUBJECTIVE) | MULTIPLE_CHOICE |
 | head | String | 내용 | 북극의 해빙 감소가 어쩌구 |
@@ -55,26 +53,25 @@ URL: /question/list
 ```
 </details>
 
----
+<br>
 
-## 문제 제공 API
+## 문제 클릭 API
 
 **Method: ![](https://img.shields.io/static/v1?label=&message=GET&color=blue)**
-URL: /question/given
+
+URL: /question/click
 
 <details markdown="1">
 <summary>details</summary>
     
 ### 요청
-    
-| name | type | description | required |
-| --- | --- | --- | --- |
-| question_id | String | 문제 id | O |
 
-**요청 예**: [http://13.124.73.201:8080/question/given?question_id=1](http://13.124.73.201:8080/question/given?question_id=1&isSolved=false)
-    
+**요청 예**: [http://13.124.73.201:8080/question/click](http://13.124.73.201:8080/question/click)
+
+<br>
+
 ### 응답
-    
+
 | name | type | description | example |
 | --- | --- | --- | --- |
 | question | Object | 제공된 문제의 정보 | { <br>"id": 1, <br>"name": "해빙 감소", <br>"type": "MULTIPLE_CHOICE", <br>"head": "북극의 해빙 감소가 ...", <br>"body": [{"row": "북극"}, {"row": "~"}], <br>"answer": "A" <br>} |
@@ -99,11 +96,12 @@ URL: /question/given
 ```
 </details>
 
----
+<br>
 
 ## 문제 풀이 API
 
 **Method: ![](https://img.shields.io/static/v1?label=&message=POST&color=brightgreen)**
+
 URL: /question/solving
 
 <details markdown="1">
@@ -127,6 +125,8 @@ URL: /question/solving
 }
 ```
 
+<br>
+
 ### 응답
 
 | name | type | description | example |
@@ -146,11 +146,12 @@ URL: /question/solving
 ```
 </details>
 
----
+<br>
 
 ## 문제 카운트 API
 
 **Method: ![](https://img.shields.io/static/v1?label=&message=GET&color=blue)**
+
 URL: /question/count
 
 <details markdown="1">
@@ -158,9 +159,9 @@ URL: /question/count
 
 ### 요청
 
-요청 파라미터 X
-
 **요청 예**: [http://13.124.73.201:8080/question/count](http://13.124.73.201:8080/question/count)
+
+<br>
 
 ### 응답
 
@@ -181,11 +182,12 @@ URL: /question/count
 ```
 </details>
 
----
+<br>
 
 ## 영상 클릭 API
 
 **Method: ![](https://img.shields.io/static/v1?label=&message=GET&color=blue)**
+
 URL: /video/click
 
 <details markdown="1">
@@ -193,16 +195,15 @@ URL: /video/click
 
 ### 요청
 
-| name | type | description | required |
-| --- | --- | --- | --- |
-| video_id | String | 영상 id | O |
+요청 예: [http://13.124.73.201:8080/video/click](http://13.124.73.201:8080/video/click)
 
-요청 예: [http://13.124.73.201:8080/video/click?video_id=1](http://13.124.73.201:8080/video/click?video_id=1)
+<br>
 
 ### 응답
 
 | name | type | description | example |
 | --- | --- | --- | --- |
+| id | Integer | 유니크 키 | 1 |
 | name | String | 이름 | 해빙 관련 영상 |
 | url | String | 링크 또는 경로 | https://.. |
 | isWatched | Boolean | 시청 여부 | false |
@@ -214,6 +215,7 @@ URL: /video/click
     "statusCode": 200,
     "responseMessage": "ok",
     "data": {
+        "id": 1,
         "name": "해빙 관련 영상",
         "url": "https://..",
         "isWatched": "false"
@@ -223,11 +225,12 @@ URL: /video/click
 
 </details>
 
----
+<br>
 
 ## 콘텐츠 남은 횟수 API
 
 **Method: ![](https://img.shields.io/static/v1?label=&message=GET&color=blue)**
+
 URL: /question/remaining
 
 <details markdown="1">
@@ -237,7 +240,9 @@ URL: /question/remaining
 
 요청 파라미터 X
 
-**요청 예**: [http://13.124.73.201:8080/question/list?question/remaining](http://13.124.73.201:8080/question/list?question/remaining)
+**요청 예**: [http://13.124.73.201:8080/question/remaining](http://13.124.73.201:8080/question/remaining)
+
+<br>
 
 ### 응답
 
