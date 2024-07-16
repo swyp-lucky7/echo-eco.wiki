@@ -119,7 +119,7 @@ URL: /character/pick <br>
 
 ---
 
-## 유저 정보 API : 구현, 배포 완료 / 테스트 진행중
+## 유저 정보 API : 구현, 배포 완료 / 테스트 진행중 (유저 보유 포인트, 영상 및 퀴즈 남은 횟수 리턴 추가?)
 
 URL: /character/user <br>
 **Method: GET**
