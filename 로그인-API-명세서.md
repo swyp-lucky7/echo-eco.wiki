@@ -1,4 +1,4 @@
-<h2> 로그인 API </h2>
+##로그인 API => 구현 완료 / 배포 완료 
 
 **Method: Hiperlink**
 
@@ -24,7 +24,7 @@ URL: 각 소셜 로그인마다 하이퍼 링크 사용
 
 </details>
 
-<h2> 로그인 유저 검증 API </h2>
+<h2> 로그인 유저 검증 API => 구현 완료 / 배포 완료 </h2>
 
 **Method:GET**
 
@@ -72,7 +72,7 @@ URL: /user/check
 </details>
 
 
-<h2> JWT 토큰 만료 시간 update </h2>
+<h2> JWT 토큰 만료 시간 update => 구현중 / 200 응답하도록 배포 완료</h2>
 
 **Method:GET**
 
