@@ -59,3 +59,43 @@ URL: /trash/clear <br>
 ```
 
 </details>
+
+---
+## 쓰레기 청소 여부 체크
+
+URL: /trash/status <br>
+**Method: GET**
+
+<details markdown="1">
+<summary>details</summary>
+
+
+### 요청
+
+| name | type | description | required |
+| --- | --- | --- | --- |
+
+**요청 예:** http://13.124.73.201:8080/trash/clear
+
+### 응답
+
+| name | type | description | example |
+| --- | --- | --- | --- |
+| isClean | Boolean | 오늘의 청소 여부 ( 오늘 청소 완료시 true, 안했을 시 false ) | true |
+
+
+응답 예시
+
+#### 성공시
+
+```json
+{
+    "statusCode": 200,
+    "responseMessage": "ok",
+    "data": {
+        "isClean": true
+    }
+}
+```
+
+</details>
