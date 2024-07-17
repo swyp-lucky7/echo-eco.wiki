@@ -61,7 +61,7 @@ URL: /trash/clear <br>
 </details>
 
 ---
-## 쓰레기 청소 여부 체크
+## 쓰레기 청소 여부 API
 
 URL: /trash/status <br>
 **Method: GET**
