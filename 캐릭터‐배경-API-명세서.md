@@ -142,7 +142,7 @@ URL: /character/user <br>
 | environment | String | clean, trash | clean |
 | backgroundImage | String | url | https://~ |
 | characterImage | String | url | https://~ |
-
+| userPoint | Integer | 유저가 가지고 있는 Point | 1000 |
 
 
 
@@ -167,6 +167,7 @@ URL: /character/user <br>
         "environment": "clean",
         "backgroundImage": "https://~",
         "characterImage": "https://~",
+        "userPoint": 1000,
     }
 }
 ```
