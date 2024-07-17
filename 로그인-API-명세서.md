@@ -42,7 +42,7 @@ URL: /user/check
  
 | name | type | description | example |
 | --- | --- | --- | --- |
-| check_status | boolean | 토큰 검증 결과 | true |
+| checkStatus | boolean | 토큰 검증 결과 | true |
 | detail | String | 결과 내용 | 검증 완료. |
 
 응답 예시
@@ -53,7 +53,7 @@ URL: /user/check
     "statusCode": 200,
     "responseMessage": "ok",
     "data": {
-        "check_status": true
+        "checkStatus": true
     	"detail": 검증 완료.
     }
 }
@@ -64,7 +64,7 @@ URL: /user/check
     "statusCode": 200,
     "responseMessage": "ok",
     "data": {
-        "check_status": false
+        "checkStatus": false
     	"detail": 검증 실패.
     }
 }
@@ -90,7 +90,7 @@ URL: /user/token/update
  
 | name | type | description | example |
 | --- | --- | --- | --- |
-| update_status | boolean | 토큰 업데이트 결과 | true |
+| updateStatus | boolean | 토큰 업데이트 결과 | true |
 
 + 업데이트한 토큰 동일한 쿠키에 담아 전송
 
@@ -102,7 +102,7 @@ URL: /user/token/update
     "statusCode": 200,
     "responseMessage": "ok",
     "data": {
-        "update_status": true
+        "updateStatus": true
     }
 }
 ```
@@ -112,7 +112,7 @@ URL: /user/token/update
     "statusCode": 200,
     "responseMessage": "ok",
     "data": {
-        "update_status": false
+        "updateStatus": false
     }
 }
 ```
