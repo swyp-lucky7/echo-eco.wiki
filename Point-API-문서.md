@@ -27,7 +27,7 @@ JWT 토큰 사용
 {
     "statusCode": 200,
     "responseMessage": "ok",
-    "data":{
+    "data" : {
             "userPoint": 100,
            }
     
@@ -73,7 +73,7 @@ JWT 토큰 사용
 {
     "statusCode": 200,
     "responseMessage": "ok",
-    "data":{
+    "data" : {
             "userPoint": 100,
            }
     
