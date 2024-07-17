@@ -1,4 +1,4 @@
-## 현재 유저 포인트 API : 구현중 (API 명세서 details 수정 필요)
+## 현재 유저 포인트 API : 구현중
 
 URL: /user/point <br>
 **Method: Get**
@@ -38,7 +38,7 @@ JWT 토큰 사용
 
 ---
 
-## 유저 포인트 증가 API : 구현중 (API 명세서 details 수정 필요)
+## 유저 포인트 증가 API : 구현중
 
 URL: /user/point <br>
 **Method: Post**
