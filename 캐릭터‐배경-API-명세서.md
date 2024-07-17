@@ -186,7 +186,7 @@ URL: /character/user <br>
 ---
 
 
-## 캐릭터 완료 API - 필요한지 체크
+## 캐릭터 완료 API - 작업 x
 
 URL: /character/complete <br>
 **Method: Post**
@@ -281,6 +281,45 @@ X
     "responseMessage": "ok",
     "data": {
         "completeMessages": [{"step":"축하1"},{"step":"축하2"}],
+    }
+}
+```
+
+</details>
+
+---
+
+## 캐릭터 쓰레기모드 이미지 api
+
+URL: /character/trash <br>
+**Method: GET**
+
+<details markdown="1">
+<summary>details</summary>
+
+
+### 요청
+
+X
+
+**요청 예:** http://13.124.73.201:8080/character/trash
+
+### 응답
+
+| name | type | description | example |
+| --- | --- | --- | --- |
+| backgroundImage | String | url | https://~ |
+| characterImage | String | url | https://~ |
+
+응답 예시
+
+```json
+{
+    "statusCode": 200,
+    "responseMessage": "ok",
+    "data": {
+        "backgroundImage": "http://~",
+        "characterImage": "http://~",
     }
 }
 ```
