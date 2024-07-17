@@ -1,4 +1,4 @@
-## 캐릭터 List API : 구현, 배포, 테스트 완료
+## 캐릭터 List API
 
 URL: /character/list <br>
 **Method: GET**
@@ -64,7 +64,7 @@ URL: /character/list <br>
 
 ---
 
-## 캐릭터 선택 API : 구현, 배포 완료 / 테스트 필요
+## 캐릭터 선택 API
 
 URL: /character/pick <br>
 **Method: POST**
