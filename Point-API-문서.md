@@ -51,6 +51,10 @@ URL: /user/point <br>
 
 JWT 토큰 사용
 
+| name | type | description | required |
+| --- | --- | --- | --- |
+| userPoint | int | 증가시킬 포인트 | O |
+
 **요청 예:** http://13.124.73.201:8080/user/point
 
 요청 body
