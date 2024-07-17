@@ -53,17 +53,19 @@ JWT 토큰 사용
 
 **요청 예:** http://13.124.73.201:8080/user/point
 
-### 응답
-
-| name | type | description | example |
-| --- | --- | --- | --- |
-| userPoint | Integer | 유저 보유 포인트 |  |
 요청 body
 ```json
 {
     "userPoint": 1
 }
 ```
+
+### 응답
+
+| name | type | description | example |
+| --- | --- | --- | --- |
+| userPoint | Integer | 유저 보유 포인트 |  |
+
 
 응답 예시
 
