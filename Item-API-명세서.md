@@ -56,7 +56,7 @@ URL: /item/list
 
 **Method: ![](https://img.shields.io/static/v1?label=&message=GET&color=blue)**
 
-URL: /item/click
+URL: /item/detail
 
 <details markdown="1">
 <summary>list</summary>
@@ -111,7 +111,7 @@ URL: /item/click
 
 **Method: ![](https://img.shields.io/static/v1?label=&message=POST&color=brightgreen)**
 
-URL: /item/pick
+URL: /item/buy
 
 <details markdown="1">
 <summary>list</summary>
