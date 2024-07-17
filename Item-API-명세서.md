@@ -67,7 +67,7 @@ URL: /item/detail
 | --- | --- | --- | --- |
 | itemId | Long | 아이템 아이디 | O |
  
-**요청 예:** http://13.124.73.201:8080/item/click
+**요청 예:** http://13.124.73.201:8080/item/detail
 
 요청 body
 ```json
@@ -122,7 +122,7 @@ URL: /item/buy
 | --- | --- | --- | --- |
 | itemId | Long | 아이템 아이디 | O |
     
-**요청 예:** http://13.124.73.201:8080/item/pick
+**요청 예:** http://13.124.73.201:8080/item/buy
     
 요청 body 
     
