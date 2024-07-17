@@ -20,8 +20,8 @@ URL: /item/list
 | name | String |  | 장난감 공 |
 | description | String | 설명 | 북극곰이 좋아하는 공 |
 | price | Integer | 구매에 필요한 포인트 | 100 |
-| level_up | Integer | 아이템이 성장시키는 레벨 | 1 |
-| image_url | String | 아이템 이미지 링크 | http://~~~/ |
+| levelUp | Integer | 아이템이 성장시키는 레벨 | 1 |
+| imageUrl | String | 아이템 이미지 링크 | http://~~~/ |
     
 응답 예시
  
@@ -35,16 +35,16 @@ URL: /item/list
     	    "name": "장난감 공",
     	    "description": "북극곰이 좋아하는 공..",
     	    "price": 100,
-    	    "level_up": 1,
-            "image_url": "http://~~"
+    	    "levelUp": 1,
+            "imageUrl": "http://~~"
     	},
     	{
     	    "id": 2,
     	    "name": "이글루",
     	    "description": "북극곰이 좋아하는 집..",
     	    "price": 200,
-    	    "level_up": 2,
-    	    "image_url": "http://~~"
+    	    "levelUp": 2,
+    	    "imageUrl": "http://~~"
     	}
     ]
 }
@@ -65,14 +65,14 @@ URL: /item/click
     
 | name | type | description | required |
 | --- | --- | --- | --- |
-| item_id | Long | 아이템 아이디 | O |
+| itemId | Long | 아이템 아이디 | O |
  
 **요청 예:** http://13.124.73.201:8080/item/click
 
 요청 body
 ```json
 {
-    	"item_id": 1
+    	"itemId": 1
 }
 ```
     
@@ -80,9 +80,9 @@ URL: /item/click
     
 | name | type | description | example |
 | --- | --- | --- | --- |
-| item | Object | 클릭한 아이템의 정보 | "{<br>    “id": 1,<br>    "name": "장난감 공",<br>    "description": "북극곰이 좋아하는 공..",<br>    "price": 100,<br>    "level_up": 1,<br>    "image_url": "http://~~"<br>}|
-| user_point | Integer | 현재 유저 보유 포인트 | 1000 |
-| available_buy | boolean | 구매 가능 여부 | true |
+| item | Object | 클릭한 아이템의 정보 | "{<br>    “id": 1,<br>    "name": "장난감 공",<br>    "description": "북극곰이 좋아하는 공..",<br>    "price": 100,<br>    "levelUp": 1,<br>    "imageUrl": "http://~~"<br>}|
+| userPoint | Integer | 현재 유저 보유 포인트 | 1000 |
+| availableBuy | boolean | 구매 가능 여부 | true |
         
     
 응답 예시
@@ -97,11 +97,11 @@ URL: /item/click
     	    "name": "장난감 공",
     	    "description": "북극곰이 좋아하는 공..",
     	    "price": 100,
-    	    "level_up": 1,
-    	    "image_url": "http://~~"
+    	    "levelUp": 1,
+    	    "imageUrl": "http://~~"
     	},
-    	"user_point": 1000
-    	"available_buy": true
+    	"userPoint": 1000
+    	"availableBuy": true
     }
 }
 ```
@@ -120,7 +120,7 @@ URL: /item/pick
     
 | name | type | description | required |
 | --- | --- | --- | --- |
-| item_id | Long | 아이템 아이디 | O |
+| itemId | Long | 아이템 아이디 | O |
     
 **요청 예:** http://13.124.73.201:8080/item/pick
     
@@ -128,7 +128,7 @@ URL: /item/pick
     
 ```json
 {
-    	"item_id": 1
+    	"itemId": 1
 }
 ```
     
@@ -136,8 +136,8 @@ URL: /item/pick
     
 | name | type | description | example |
 | --- | --- | --- | --- |
-| item | Object | 클릭한 아이템의 정보 | {<br>“id": 1,<br>"name": "장난감 공",<br>"description": "북극곰이 좋아하는 공..",<br>"price": 100,<br>"level_up": 1<br>"image_url": "http://~~"<br>}|
-| user_point | Integer | 현재 유저 보유 포인트<br>(구매 후 유저 포인트) | 1000 |
+| item | Object | 클릭한 아이템의 정보 | {<br>“id": 1,<br>"name": "장난감 공",<br>"description": "북극곰이 좋아하는 공..",<br>"price": 100,<br>"levelUp": 1<br>"imageUrl": "http://~~"<br>}|
+| userPoint | Integer | 현재 유저 보유 포인트<br>(구매 후 유저 포인트) | 1000 |
 | level | Integer | 현재 캐릭터 레벨<br>(구매 후 캐릭터 레벨) | 10 |
     
 응답 예시
@@ -152,10 +152,10 @@ URL: /item/pick
     	    "name": "장난감 공",
     	    "description": "북극곰이 좋아하는 공..",
     	    "price": 100,
-    	    "level_up": 1,
-    	    "image_url": "http://~~"
+    	    "levelUp": 1,
+    	    "imageUrl": "http://~~"
     	},
-    	"user_point": 900
+    	"userPoint": 900
     	"level": 10
     }
 }
