@@ -18,7 +18,7 @@ JWT 토큰 사용
 
 | name | type | description | example |
 | --- | --- | --- | --- |
-| user_point | Integer | 유저 보유 포인트 |  |
+| userPoint | Integer | 유저 보유 포인트 |  |
 
 
 응답 예시
@@ -28,7 +28,7 @@ JWT 토큰 사용
     "statusCode": 200,
     "responseMessage": "ok",
     "data":{
-            "user_point": 100,
+            "userPoint": 100,
            }
     
 }
