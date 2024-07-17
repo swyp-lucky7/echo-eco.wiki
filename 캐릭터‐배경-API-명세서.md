@@ -186,7 +186,7 @@ URL: /character/user <br>
 ---
 
 
-## 캐릭터 완료 API : 구현중 (API 명세서 details 수정 필요)
+## 캐릭터 완료 API - 필요한지 체크
 
 URL: /character/complete <br>
 **Method: Post**
