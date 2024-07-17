@@ -119,7 +119,7 @@ URL: /character/pick <br>
 
 ---
 
-## 유저 정보 API : 구현, 배포 완료 / 테스트 진행중 (유저 보유 포인트, 영상 및 퀴즈 남은 횟수 리턴 추가?)
+## 유저 정보 API
 
 URL: /character/user <br>
 **Method: GET**
@@ -186,9 +186,9 @@ URL: /character/user <br>
 ---
 
 
-## 캐릭터 삭제 API : 구현중 (API 명세서 details 수정 필요)
+## 캐릭터 완료 API : 구현중 (API 명세서 details 수정 필요)
 
-URL: /character/delete <br>
+URL: /character/complete <br>
 **Method: Post**
 
 <details markdown="1">
@@ -202,7 +202,7 @@ URL: /character/delete <br>
 | type | String (ANIMAL, PLANT) | 동물: ANIMAL, 식물: PLANT, 모두 검색일 경우 적지 않는다. | X |
 | isPossible | String (true, false) | 캐릭터 사용 가능 여부 | X |
 
-**요청 예:** http://13.124.73.201:8080/character/list?type=ANIMAL&isPossible=true
+**요청 예:** http://13.124.73.201:8080/character/complete
 
 ### 응답
 
