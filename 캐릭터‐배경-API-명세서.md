@@ -280,7 +280,7 @@ X
     "statusCode": 200,
     "responseMessage": "ok",
     "data": {
-        "completeMessage": [{"step":"축하1"},{"step":"축하2"}],
+        "completeMessages": [{"step":"축하1"},{"step":"축하2"}],
     }
 }
 ```
