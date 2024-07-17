@@ -23,7 +23,7 @@ URL: /character/list <br>
 | id | Integer | 유니크키 |  |
 | type | String  | (ANIMAL, PLANT)동물, 식물 | ANIMAL |
 | name | String |  | 폴라 |
-| description | String | 설명 | [{"step”: “설명1”}, {”step”: “설명2”}] |
+| descriptions | String | 설명 | [{"step":"설명1"},{"step":"설명2"}] |
 | maxLevel | Integer | 맥스 레벨 | 100 |
 | isPossible | Boolean | 사용가능 여부 | true 또는 false |
 | pickImage | String | 이미지 url | https://~ |
@@ -40,7 +40,7 @@ URL: /character/list <br>
             "id": 1,
             "type": "ANIMAL",
             "name": "폴라",
-            "description": "하얀 곰",
+            "descriptions": [{"step":"설명1"},{"step":"설명2"}],
             "maxLevel": 100,
             "isPossible": true,
             "pickImage": "https://~",
@@ -50,7 +50,7 @@ URL: /character/list <br>
             "id": 2,
             "type": "ANIMAL",
             "name": "쿼카",
-            "description": "쿼카",
+            "descriptions": [{"step":"설명1"},{"step":"설명2"}],
             "maxLevel": 100,
             "isPossible": false,
             "pickImage": "https://~",
@@ -95,7 +95,7 @@ URL: /character/pick <br>
 | id | Integer | 유니크키 |  |
 | type | String | (ANIMAL, PLANT)동물, 식물 | ANIMAL |
 | name | String |  | 폴라 |
-| description | String | 설명 | [{"step”: “설명1”}, {”step”: “설명2”}] |
+| descriptions | String | 설명 | [{"step":"설명1"},{"step":"설명2"}] |
 | maxLevel | Integer | 맥스 레벨 | 100 |
 | isPossible | Boolean | 사용가능 여부 | true 또는 false |
 
@@ -109,7 +109,7 @@ URL: /character/pick <br>
         "id": 1,
         "type": "ANIMAL",
         "name": "폴라",
-        "description": "하얀 곰",
+        "descriptions": [{"step":"설명1"},{"step":"설명2"}],
         "maxLevel": 100,
         "isPossible": true
     },
@@ -159,7 +159,7 @@ URL: /character/user <br>
             "id": 1,
             "type": "ANIMAL",
             "name": "폴라",
-            "description": "하얀 곰",
+            "descriptions": [{"step":"설명1"},{"step":"설명2"}],
             "maxLevel": 100,
             "isPossible": true
         },
@@ -211,7 +211,7 @@ URL: /character/complete <br>
 | id | Integer | 유니크키 |  |
 | type | String  | (ANIMAL, PLANT)동물, 식물 | ANIMAL |
 | name | String |  | 폴라 |
-| description | String | 설명 | [{"step”: “설명1”}, {”step”: “설명2”}] |
+| descriptions | String | 설명 | [{"step":"설명1"},{"step":"설명2"}] |
 | maxLevel | Integer | 맥스 레벨 | 100 |
 | isPossible | Boolean | 사용가능 여부 | true 또는 false |
 | pickImage | String | 이미지 url | https://~ |
@@ -228,7 +228,7 @@ URL: /character/complete <br>
             "id": 1,
             "type": "ANIMAL",
             "name": "폴라",
-            "description": "하얀 곰",
+            "descriptions": [{"step":"설명1"},{"step":"설명2"}],
             "maxLevel": 100,
             "isPossible": true,
             "pickImage": "https://~",
@@ -238,7 +238,7 @@ URL: /character/complete <br>
             "id": 2,
             "type": "ANIMAL",
             "name": "쿼카",
-            "description": "쿼카",
+            "descriptions": [{"step":"설명1"},{"step":"설명2"}],
             "maxLevel": 100,
             "isPossible": false,
             "pickImage": "https://~",
@@ -252,10 +252,10 @@ URL: /character/complete <br>
 
 ---
 
-## 캐릭터 성장 완료 메시지 API : 구현중 (API 명세서 details 수정 필요)
+## 캐릭터 성장 완료 메시지 API
 
-URL: /character/maxlevel <br>
-**Method: Get**
+URL: /character/complete/messages <br>
+**Method: GET**
 
 <details markdown="1">
 <summary>details</summary>
@@ -263,25 +263,15 @@ URL: /character/maxlevel <br>
 
 ### 요청
 
-| name | type | description | required |
-| --- | --- | --- | --- |
-| type | String (ANIMAL, PLANT) | 동물: ANIMAL, 식물: PLANT, 모두 검색일 경우 적지 않는다. | X |
-| isPossible | String (true, false) | 캐릭터 사용 가능 여부 | X |
+X
 
-**요청 예:** http://13.124.73.201:8080/character/list?type=ANIMAL&isPossible=true
+**요청 예:** http://13.124.73.201:8080/character/complete/messages
 
 ### 응답
 
 | name | type | description | example |
 | --- | --- | --- | --- |
-| id | Integer | 유니크키 |  |
-| type | String  | (ANIMAL, PLANT)동물, 식물 | ANIMAL |
-| name | String |  | 폴라 |
-| description | String | 설명 | [{"step”: “설명1”}, {”step”: “설명2”}] |
-| maxLevel | Integer | 맥스 레벨 | 100 |
-| isPossible | Boolean | 사용가능 여부 | true 또는 false |
-| pickImage | String | 이미지 url | https://~ |
-| frameImage | String | 이미지 url | https://~ |
+| completeMessages | String | 만렙 완료 시 보여줄 메세지 | [{"step":"축하1"},{"step":"축하2"}]
 
 응답 예시
 
@@ -289,28 +279,9 @@ URL: /character/maxlevel <br>
 {
     "statusCode": 200,
     "responseMessage": "ok",
-    "data": [
-        {
-            "id": 1,
-            "type": "ANIMAL",
-            "name": "폴라",
-            "description": "하얀 곰",
-            "maxLevel": 100,
-            "isPossible": true,
-            "pickImage": "https://~",
-            "frameImage": "https://~",
-        },
-        {
-            "id": 2,
-            "type": "ANIMAL",
-            "name": "쿼카",
-            "description": "쿼카",
-            "maxLevel": 100,
-            "isPossible": false,
-            "pickImage": "https://~",
-            "frameImage": "https://~",
-        }
-    ]
+    "data": {
+        "completeMessage": [{"step":"축하1"},{"step":"축하2"}],
+    }
 }
 ```
 
