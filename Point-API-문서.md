@@ -64,7 +64,7 @@ JWT 토큰 사용
 
 | name | type | description | example |
 | --- | --- | --- | --- |
-| userPoint | Integer | 유저 보유 포인트 |  |
+| userPoint | Integer | 유저 보유 포인트 (증가된 후) |  |
 
 
 응답 예시
