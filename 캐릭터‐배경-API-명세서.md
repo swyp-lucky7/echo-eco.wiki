@@ -88,7 +88,11 @@ URL: /character/pick <br>
 
 | name | type | description | example |
 | --- | --- | --- | --- |
-| userPoint | Integer | 유저가 현재 가진 point | 20 |
+| id | Integer | 유니크키 |  |
+| name | String |  | 폴라 |
+| descriptions | String | 설명 | [{"step":"설명1"},{"step":"설명2"}] |
+| maxLevel | Integer | 맥스 레벨 | 100 |
+| isPossible | Boolean | 사용가능 여부 | true 또는 false |
 
 응답 예시
 
@@ -97,10 +101,15 @@ URL: /character/pick <br>
     "statusCode": 200,
     "responseMessage": "ok",
     "data": {
-        "userPoint": 20,
+        "id": 1,
+        "name": "폴라",
+        "descriptions": [{"step":"설명1"},{"step":"설명2"}],
+        "maxLevel": 100,
+        "isPossible": true
     },
 }
 ```
+
 </details>    
 
 ---
