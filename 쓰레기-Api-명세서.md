@@ -30,7 +30,7 @@ URL: /trash/clear <br>
     "responseMessage": "ok",
     "data": {
         "addPoint": 20,
-        "userPoint": 20,
+        "afterPoint": 20,
     }
 }
 ```
