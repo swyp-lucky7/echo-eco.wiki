@@ -29,7 +29,8 @@ URL: /trash/clear <br>
     "statusCode": 200,
     "responseMessage": "ok",
     "data": {
-        "userPoint": 20
+        "addPoint": 20,
+        "userPoint": 20,
     }
 }
 ```
