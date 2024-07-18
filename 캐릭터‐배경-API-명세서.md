@@ -21,11 +21,9 @@ URL: /character/list <br>
 | --- | --- | --- | --- |
 | id | Integer | 유니크키 |  |
 | name | String |  | 폴라 |
-| descriptions | String | 설명 | [{"step":"설명1"},{"step":"설명2"}] |
-| maxLevel | Integer | 맥스 레벨 | 100 |
+| speechBubble | String | 말풍선 | 난 폴라야 |
 | isPossible | Boolean | 사용가능 여부 | true 또는 false |
-| pickImage | String | 이미지 url | https://~ |
-| frameImage | String | 이미지 url | https://~ |
+| image | String | 이미지 url | https://~ |
 
 응답 예시
 
@@ -37,21 +35,17 @@ URL: /character/list <br>
         {
             "id": 1,
             "name": "폴라",
-            "descriptions": [{"step":"설명1"},{"step":"설명2"}],
-            "maxLevel": 100,
+            "speechBubble": "안녕 난 폴라야",
             "isPossible": true,
-            "pickImage": "https://~",
-            "frameImage": "https://~",
+            "image": "https://~",
         },
         {
             "id": 2,
-            "name": "쿼카",
-            "descriptions": [{"step":"설명1"},{"step":"설명2"}],
-            "maxLevel": 100,
+            "name": "폴라",
+            "speechBubble": "안녕 난 쿼카야",
             "isPossible": false,
-            "pickImage": "https://~",
-            "frameImage": "https://~",
-        }
+            "image": "https://~",
+        },
     ]
 }
 ```
