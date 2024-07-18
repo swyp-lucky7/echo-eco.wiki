@@ -18,11 +18,7 @@ URL: /trash/clear <br>
 
 | name | type | description | example |
 | --- | --- | --- | --- |
-| character | Object | 사용중인 동물의 정보 | json |
-| level | Integer | 현재 캐릭터 레벨 | 29 |
-| environment | String | clean, trash | clean |
-| backgroundImage | String | url | https://~ |
-| characterImage | String | url | https://~ |
+| userPoint | Integer | 유저가 가지고 있는 point | 20 |
 
 응답 예시
 
@@ -33,18 +29,7 @@ URL: /trash/clear <br>
     "statusCode": 200,
     "responseMessage": "ok",
     "data": {
-        "character": {
-            "id": 1,
-            "type": "ANIMAL",
-            "name": "폴라",
-            "description": "하얀 곰",
-            "maxLevel": 100,
-            "isPossible": true
-        },
-        "level": 25,
-        "environment": "clean",
-        "backgroundImage": "https://~",
-        "characterImage": "https://~",
+        "userPoint": 20
     }
 }
 ```
