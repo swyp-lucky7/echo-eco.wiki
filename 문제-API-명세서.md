@@ -2,14 +2,14 @@
 
 **Method: ![](https://img.shields.io/static/v1?label=&message=GET&color=blue)**
 
-URL: /question/click
+URL: /question
 
 <details markdown="1">
 <summary>details</summary>
     
 ### 요청
 
-**요청 예**: [http://13.124.73.201:8080/question/click](http://13.124.73.201:8080/question/click)
+**요청 예**: [http://13.124.73.201:8080/question](http://13.124.73.201:8080/question)
 
 <br>
 
@@ -44,7 +44,7 @@ URL: /question/click
 
 **Method: ![](https://img.shields.io/static/v1?label=&message=POST&color=brightgreen)**
 
-URL: /question/solving
+URL: /question/post
 
 <details markdown="1">
 <summary>details</summary>
@@ -56,7 +56,7 @@ URL: /question/solving
 | id | Integer | 문제 id | 1 | O |
 | select | String | 선택한 답 | A | O |
 
-**요청 예**: http://13.124.73.201:8080/question/solving
+**요청 예**: http://13.124.73.201:8080/question/post
 
 요청 body
 
@@ -130,14 +130,14 @@ URL: /question/count
 
 **Method: ![](https://img.shields.io/static/v1?label=&message=GET&color=blue)**
 
-URL: /video/click
+URL: /video
 
 <details markdown="1">
 <summary>details</summary>
 
 ### 요청
 
-요청 예: [http://13.124.73.201:8080/video/click](http://13.124.73.201:8080/video/click)
+요청 예: [http://13.124.73.201:8080/video](http://13.124.73.201:8080/video)
 
 <br>
 
