@@ -56,7 +56,7 @@ URL: /item/list
 
 **Method: ![](https://img.shields.io/static/v1?label=&message=GET&color=blue)**
 
-URL: /item/detail
+URL: /item/{itemId}
 
 <details markdown="1">
 <summary>list</summary>
@@ -67,14 +67,8 @@ URL: /item/detail
 | --- | --- | --- | --- |
 | itemId | Long | 아이템 아이디 | O |
  
-**요청 예:** http://13.124.73.201:8080/item/detail
+**요청 예:** http://13.124.73.201:8080/item/1
 
-요청 body
-```json
-{
-    	"itemId": 1
-}
-```
     
 ### 응답
     
