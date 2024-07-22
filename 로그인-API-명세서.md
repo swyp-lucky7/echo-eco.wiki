@@ -36,7 +36,7 @@ URL: /login/token/{userEmail}
 
 ### 요청
    
-**요청 예:** http://13.124.73.201:8080/login/token/echoeco@naver.com<br>
+**요청 예:** http://13.124.73.201:8080/user/token/echoeco@naver.com<br>
 
 ### 응답
  
