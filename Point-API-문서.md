@@ -38,7 +38,7 @@ JWT 토큰 사용
 
 ---
 
-## 유저 포인트 증가 API : 구현중
+## 유저 포인트 증가 API : 삭제 (다른 api 를 통해 포인트 증가할 예정)
 
 URL: /user/point <br>
 **Method: Post**
