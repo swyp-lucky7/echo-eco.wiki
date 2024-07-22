@@ -1,4 +1,4 @@
-## 로그인 API : 구현 완료 / 배포 완료 
+## 로그인 하이퍼링크 : 구현 완료 / 배포 완료 
 
 **Method: Hiperlink**
 
@@ -14,14 +14,48 @@ URL: 각 소셜 로그인마다 하이퍼 링크 사용
 **요청 (카카오 로그인):** http://13.124.73.201:8080/oauth2/authorization/kakao
     
 ### 응답
-로그인 처리 후 JWT 토큰을 생성해 쿠키에 넣어 반환<br>
-쿠키 이름: Authorization<br>
-이후 api 호출시 쿠키를 함께 백엔드 서버로 보내면, 백엔드 서버에서 검증 진행.
+로그인 유저정보를 백엔드 서버에 저장 후, 유저 이메일 정보를 url 에 쿼리문으로 넣어 리다이렉션
 
 
 응답 예시
-<img width="1283" alt="image" src="https://github.com/swyp-lucky7/echo-eco/assets/83411161/3556068c-4734-4c55-b751-d32e7963f4c5">
+http://localhost:3000/loginwait?useremail=echoeco@naver.com
 
+위 url 로 리디렉션
+프론트 서버에선 해당 url 리다이렉션 시 아래 로그인 유저 토큰 api 호출 필요.
+
+</details>
+
+<h2> 로그인 유저 토큰 API : 구현 중 </h2>
+
+**Method:GET**
+
+URL: /login/token/{useremail}
+
+<details markdown="1">
+<summary>detail</summary>
+
+### 요청
+   
+**요청 예:** http://13.124.73.201:8080/login/token/echoeco@naver.com<br>
+
+### 응답
+ 
+| name | type | description | example |
+| --- | --- | --- | --- |
+| authorization | String | 유저 JWT 토큰 | enfknajejdnakd.... |
+
+응답 예시
+
+
+```json
+{
+    "statusCode": 200,
+    "responseMessage": "ok",
+    "data": {
+        "authorization": "enfknajejdnakd..."
+    }
+}
+```
 </details>
 
 <h2> 로그인 유저 검증 API : 구현 완료 / 배포 완료 </h2>
