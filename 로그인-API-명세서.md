@@ -29,7 +29,7 @@ http://localhost:3000/loginwait?useremail=echoeco@naver.com
 
 **Method:GET**
 
-URL: /login/token/{useremail}
+URL: /login/token/{userEmail}
 
 <details markdown="1">
 <summary>detail</summary>
