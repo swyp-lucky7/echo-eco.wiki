@@ -90,42 +90,6 @@ URL: /question/post
 
 <br>
 
-## 문제 카운트 API
-
-**Method: ![](https://img.shields.io/static/v1?label=&message=GET&color=blue)**
-
-URL: /question/count
-
-<details markdown="1">
-<summary>details</summary>
-
-### 요청
-
-**요청 예**: [http://13.124.73.201:8080/question/count](http://13.124.73.201:8080/question/count)
-
-<br>
-
-### 응답
-
-| name | type | description | example |
-| --- | --- | --- | --- |
-| count | Integer | 문제 푼 횟수 | 2 |
-
-**응답 예시**
-
-```json
-{
-    "statusCode": 200,
-    "responseMessage": "ok",
-    "data": {
-        "count": 2
-    }
-} 
-```
-</details>
-
-<br>
-
 ## 영상 클릭 API
 
 **Method: ![](https://img.shields.io/static/v1?label=&message=GET&color=blue)**
