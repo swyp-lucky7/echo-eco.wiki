@@ -17,7 +17,12 @@ URL: /question
 
 | name | type | description | example |
 | --- | --- | --- | --- |
-| question | Object | 제공된 문제의 정보 | { <br>"id": 1, <br>"name": "해빙 감소", <br>"type": "MULTIPLE_CHOICE", <br>"head": "북극의 해빙 감소가 ...", <br>"body": [{"row": "북극"}, {"row": "~"}], <br>"answer": "A" <br>} |
+| id | Integer | 문제 id | 1 |
+| name | String | 문제 이름 | 해빙 감소 |
+| type | String(MULTIPLE_CHOICE, SUBJECTIVE) | 문제 타입 | MULTIPLE_CHOICE |
+| head | String | 문제 헤더 | 북극의 해빙 감소가 전 세계 기후에 미치는 영향 중 옳지 않은 것은 무엇입니까? |
+| body | String | 문제 바디 | {"row": "북극"}, {"row": "~"} |
+| answer | String | 정답 | A |
 
 **응답 예시**
 
@@ -26,14 +31,12 @@ URL: /question
     "statusCode": 200,
     "responseMessage": "ok",
     "data": {
-        "question": {
-            "id": 1,
-            "name": "해빙 감소",
-            "type": "MULTIPLE_CHOICE",
-            "head": "북극의 해빙 감소가 전 세계 기후에 미치는 영향 중 옳지 않은 것은 무엇입니까?",
-            "body": [{"row": "북극"}, {"row": "~"}],
-            "answer": "A"
-        }
+        "id": 1,
+        "name": "해빙 감소",
+        "type": "MULTIPLE_CHOICE",
+        "head": "북극의 해빙 감소가 전 세계 기후에 미치는 영향 중 옳지 않은 것은 무엇입니까?",
+        "body": [{"row": "북극"}, {"row": "~"}],
+        "answer": "A"
     }
 ```
 </details>
@@ -112,7 +115,6 @@ URL: /video
 | id | Integer | 유니크 키 | 1 |
 | name | String | 이름 | 해빙 관련 영상 |
 | url | String | 링크 또는 경로 | https://.. |
-| isWatched | Boolean | 시청 여부 | false |
 
 **응답 예시**
 
@@ -123,10 +125,46 @@ URL: /video
     "data": {
         "id": 1,
         "name": "해빙 관련 영상",
-        "url": "https://..",
-        "isWatched": "false"
+        "url": "https://.."
     }
 }
+```
+
+</details>
+
+<br>
+
+## 영상 시청 API
+
+**Method: ![](https://img.shields.io/static/v1?label=&message=POST&color=brightgreen)**
+
+URL: /video/end
+
+<details markdown="1">
+<summary>details</summary>
+
+### 요청
+
+**요청 예**: [http://13.124.73.201:8080/video/end](http://13.124.73.201:8080/video/end)
+
+<br>
+
+### 응답
+
+| name | type | description | example |
+| --- | --- | --- | --- |
+| isWatched | Boolean | 시청 여부 | true |
+
+**응답 예시**
+
+```json
+{
+    "statusCode": 200,
+    "responseMessage": "ok",
+    "data": {
+        "isWatched": true
+    }
+} 
 ```
 
 </details>
@@ -144,7 +182,7 @@ URL: /contents/remaining
 
 ### 요청
 
-**요청 예**: [http://13.124.73.201:8080/contents/remaining](http://13.124.73.201:8080/question/remaining)
+**요청 예**: [http://13.124.73.201:8080/contents/remaining](http://13.124.73.201:8080/contents/remaining)
 
 <br>
 
