@@ -173,14 +173,14 @@ URL: /video
 
 **Method: ![](https://img.shields.io/static/v1?label=&message=GET&color=blue)**
 
-URL: /question/remaining
+URL: /contents/remaining
 
 <details markdown="1">
 <summary>details</summary>
 
 ### 요청
 
-**요청 예**: [http://13.124.73.201:8080/question/remaining](http://13.124.73.201:8080/question/remaining)
+**요청 예**: [http://13.124.73.201:8080/contents/remaining](http://13.124.73.201:8080/question/remaining)
 
 <br>
 
