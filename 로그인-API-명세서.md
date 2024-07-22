@@ -25,7 +25,7 @@ http://localhost:3000/loginwait?useremail=echoeco@naver.com
 
 </details>
 
-<h2> 로그인 유저 토큰 API : 구현 중 </h2>
+<h2> 로그인 유저 토큰 API : 구현 완료/ 배포 완료 </h2>
 
 **Method:GET**
 
