@@ -21,7 +21,7 @@ URL: /character/list <br>
 | --- | --- | --- | --- |
 | id | Integer | 유니크키 |  |
 | name | String |  | 폴라 |
-| speechBubble | String | 말풍선 | 난 폴라야 |
+| descriptions | String | 설명 | "[{\"step\":\"11\"},{\"step\":\"2\"}]" |
 | isPossible | Boolean | 사용가능 여부 | true 또는 false |
 | image | String | 이미지 url | https://~ |
 
@@ -35,14 +35,14 @@ URL: /character/list <br>
         {
             "id": 1,
             "name": "폴라",
-            "speechBubble": "안녕 난 폴라야",
+            "descriptions": "[{\"step\":\"11\"},{\"step\":\"2\"}]",,
             "isPossible": true,
             "image": "https://~",
         },
         {
             "id": 2,
             "name": "폴라",
-            "speechBubble": "안녕 난 쿼카야",
+            "descriptions": "[{\"step\":\"11\"},{\"step\":\"2\"}]",,
             "isPossible": false,
             "image": "https://~",
         },
@@ -84,7 +84,7 @@ URL: /character/pick <br>
 | --- | --- | --- | --- |
 | id | Integer | 유니크키 |  |
 | name | String |  | 폴라 |
-| descriptions | String | 설명 | [{"step":"설명1"},{"step":"설명2"}] |
+| descriptions | String | 설명 | "[{\"step\":\"11\"},{\"step\":\"2\"}]" |
 | maxLevel | Integer | 맥스 레벨 | 100 |
 | isPossible | Boolean | 사용가능 여부 | true 또는 false |
 
@@ -97,7 +97,7 @@ URL: /character/pick <br>
     "data": {
         "id": 1,
         "name": "폴라",
-        "descriptions": [{"step":"설명1"},{"step":"설명2"}],
+        "descriptions": "[{\"step\":\"11\"},{\"step\":\"2\"}]",
         "maxLevel": 100,
         "isPossible": true
     },
@@ -210,7 +210,7 @@ URL: /character/complete <br>
 | --- | --- | --- | --- |
 | id | Integer | 유니크키 |  |
 | name | String |  | 폴라 |
-| descriptions | String | 설명 | [{"step":"설명1"},{"step":"설명2"}] |
+| descriptions | String | 설명 | "[{\"step\":\"11\"},{\"step\":\"2\"}]" |
 | maxLevel | Integer | 맥스 레벨 | 100 |
 | isPossible | Boolean | 사용가능 여부 | true 또는 false |
 | pickImage | String | 이미지 url | https://~ |
@@ -226,7 +226,7 @@ URL: /character/complete <br>
         {
             "id": 1,
             "name": "폴라",
-            "descriptions": [{"step":"설명1"},{"step":"설명2"}],
+            "descriptions": "[{\"step\":\"11\"},{\"step\":\"2\"}]",
             "maxLevel": 100,
             "isPossible": true,
             "pickImage": "https://~",
@@ -235,7 +235,7 @@ URL: /character/complete <br>
         {
             "id": 2,
             "name": "쿼카",
-            "descriptions": [{"step":"설명1"},{"step":"설명2"}],
+            "descriptions": "[{\"step\":\"11\"},{\"step\":\"2\"}]",
             "maxLevel": 100,
             "isPossible": false,
             "pickImage": "https://~",
@@ -268,7 +268,7 @@ X
 
 | name | type | description | example |
 | --- | --- | --- | --- |
-| completeMessages | String | 만렙 완료 시 보여줄 메세지 | [{"step":"축하1"},{"step":"축하2"}]
+| completeMessages | String | 만렙 완료 시 보여줄 메세지 | "[{\"step\":\"축하1\"},{\"step\":\"축하2\"}]" |
 
 응답 예시
 
@@ -277,7 +277,7 @@ X
     "statusCode": 200,
     "responseMessage": "ok",
     "data": {
-        "completeMessages": [{"step":"축하1"},{"step":"축하2"}],
+        "completeMessages": "[{\"step\":\"축하1\"},{\"step\":\"축하2\"}]",
     }
 }
 ```
