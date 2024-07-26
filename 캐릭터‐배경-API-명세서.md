@@ -187,7 +187,7 @@ URL: /character/user <br>
 ---
 
 
-## 캐릭터 완료 API - 작업 x
+## 캐릭터 완료 API
 
 URL: /character/complete <br>
 **Method: Post**
@@ -198,23 +198,13 @@ URL: /character/complete <br>
 
 ### 요청
 
-| name | type | description | required |
-| --- | --- | --- | --- |
-| isPossible | String (true, false) | 캐릭터 사용 가능 여부 | X |
+X
 
 **요청 예:** http://13.124.73.201:8080/character/complete
 
 ### 응답
 
-| name | type | description | example |
-| --- | --- | --- | --- |
-| id | Integer | 유니크키 |  |
-| name | String |  | 폴라 |
-| descriptions | String | 설명 | "[{\"step\":\"11\"},{\"step\":\"2\"}]" |
-| maxLevel | Integer | 맥스 레벨 | 100 |
-| isPossible | Boolean | 사용가능 여부 | true 또는 false |
-| pickImage | String | 이미지 url | https://~ |
-| frameImage | String | 이미지 url | https://~ |
+X
 
 응답 예시
 
@@ -222,26 +212,7 @@ URL: /character/complete <br>
 {
     "statusCode": 200,
     "responseMessage": "ok",
-    "data": [
-        {
-            "id": 1,
-            "name": "폴라",
-            "descriptions": "[{\"step\":\"11\"},{\"step\":\"2\"}]",
-            "maxLevel": 100,
-            "isPossible": true,
-            "pickImage": "https://~",
-            "frameImage": "https://~",
-        },
-        {
-            "id": 2,
-            "name": "쿼카",
-            "descriptions": "[{\"step\":\"11\"},{\"step\":\"2\"}]",
-            "maxLevel": 100,
-            "isPossible": false,
-            "pickImage": "https://~",
-            "frameImage": "https://~",
-        }
-    ]
+    "data": "ok"
 }
 ```
 
